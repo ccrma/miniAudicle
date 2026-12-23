@@ -6,4 +6,4 @@
 	url = https://github.com/ccrma/chugins.git
 [submodule "src/chump"]
 	path = src/chump
-	url = git@github.com:ccrma/chump.git
+	url = https://github.com/ccrma/chump.git
